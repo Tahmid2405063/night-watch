@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: night-watch
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    healthCheckPath: /health
+    autoDeploy: false
